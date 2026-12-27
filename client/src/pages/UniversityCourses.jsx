@@ -29,11 +29,11 @@ function UniversityCourses() {
   ];
 
   return (
-    <section className="py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-6">
+    <section className="bg-white py-12 sm:py-16 lg:py-20">
+      <div className="mx-auto max-w-7xl px-5 sm:px-6">
         {/* Heading */}
-        <div className="text-center mb-14">
-          <h2 className="text-5xl font-bold text-gray-900">
+        <div className="mb-10 text-center sm:mb-14">
+          <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
             University Courses
           </h2>
 
@@ -41,18 +41,18 @@ function UniversityCourses() {
         </div>
 
         {/* Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+        <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3 lg:gap-10">
           {courses.slice(0, 3).map((course, index) => (
             <Link to={course.path} key={index} className="group cursor-pointer">
               <div className="overflow-hidden rounded-xl shadow-lg">
                 <img
                   src={course.image}
                   alt={course.title}
-                  className="w-full h-80 object-cover transition duration-500 group-hover:scale-110"
+                  className="h-56 w-full object-cover transition duration-500 group-hover:scale-110 sm:h-64 lg:h-80"
                 />
               </div>
 
-              <h3 className="text-center text-3xl font-semibold mt-6 group-hover:text-red-600 transition">
+              <h3 className="mt-4 text-center text-xl font-semibold transition group-hover:text-red-600 sm:mt-6 sm:text-2xl lg:text-3xl">
                 {course.title}
               </h3>
             </Link>
@@ -60,17 +60,17 @@ function UniversityCourses() {
         </div>
 
         {/* Bottom Center Card */}
-        <div className="flex justify-center mt-12">
-          <Link to={courses[3].path} className="group cursor-pointer w-full md:w-[60%] lg:w-[40%]">
+        <div className="mt-10 flex justify-center sm:mt-12">
+          <Link to={courses[3].path} className="group w-full cursor-pointer sm:w-[60%] lg:w-[40%]">
             <div className="overflow-hidden rounded-xl shadow-lg">
               <img
                 src={courses[3].image}
                 alt={courses[3].title}
-                className="w-full h-80 object-cover transition duration-500 group-hover:scale-110"
+                className="h-56 w-full object-cover transition duration-500 group-hover:scale-110 sm:h-64 lg:h-80"
               />
             </div>
 
-            <h3 className="text-center text-3xl font-semibold mt-6 group-hover:text-red-600 transition">
+            <h3 className="mt-4 text-center text-xl font-semibold transition group-hover:text-red-600 sm:mt-6 sm:text-2xl lg:text-3xl">
               {courses[3].title}
             </h3>
           </Link>

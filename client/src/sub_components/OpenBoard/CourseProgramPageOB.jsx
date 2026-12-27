@@ -1,22 +1,22 @@
 function CourseProgramPageOB() {
   return (
-    <section className="bg-white py-20">
-      <div className="max-w-7xl mx-auto px-6">
+    <section className="bg-white py-12 sm:py-16 lg:py-20">
+      <div className="mx-auto max-w-7xl px-5 sm:px-6">
         {/* ================= 10th ================= */}
 
-        <div className="grid lg:grid-cols-2 gap-14 items-center mb-24">
+        <div className="mb-14 grid items-center gap-9 sm:mb-20 lg:mb-24 lg:grid-cols-2 lg:gap-14">
           {/* Left */}
 
           <div>
-            <h1 className="text-5xl font-bold mb-8">10th</h1>
+            <h1 className="mb-5 text-3xl font-bold sm:mb-8 sm:text-4xl lg:text-5xl">10th</h1>
 
             <div className="space-y-8">
               <div>
-                <h2 className="text-3xl font-bold mb-4">
+                <h2 className="mb-3 text-xl font-bold sm:mb-4 sm:text-2xl lg:text-3xl">
                   NIOS 10th Admission – Open Board 2025 | Study with Flexibility
                 </h2>
 
-                <p className="text-gray-700 leading-9 text-lg">
+                <p className="text-base leading-7 text-gray-700 sm:text-lg sm:leading-9">
                   Complete your 10th class through NIOS (National Institute of
                   Open Schooling) with offline exams conducted at authorized
                   NIOS centers across India. Study at your own pace and appear
@@ -29,12 +29,12 @@ function CourseProgramPageOB() {
               </div>
 
               <div>
-                <h2 className="text-3xl font-bold mb-4">
+                <h2 className="mb-3 text-xl font-bold sm:mb-4 sm:text-2xl lg:text-3xl">
                   BOSSE Open Board – Learn & Appear Exams Online with
                   Flexibility
                 </h2>
 
-                <p className="text-gray-700 leading-9 text-lg">
+                <p className="text-base leading-7 text-gray-700 sm:text-lg sm:leading-9">
                   BOSSE (Board of Open Schooling & Skill Education) offers
                   flexible open schooling with online study support and online
                   examination facilities. Students, working professionals, and
@@ -52,36 +52,36 @@ function CourseProgramPageOB() {
             <img
               src="https://images.unsplash.com/photo-1503676382389-4809596d5290?w=900"
               alt=""
-              className="rounded-3xl shadow-xl object-cover h-full hover:scale-105 duration-500"
+              className="h-64 w-full rounded-3xl object-cover shadow-xl duration-500 hover:scale-105 sm:h-96 lg:h-full"
             />
           </div>
         </div>
 
         {/* ================= 12th ================= */}
 
-        <div className="grid lg:grid-cols-2 gap-14 items-center">
+        <div className="grid items-center gap-9 lg:grid-cols-2 lg:gap-14">
           {/* Image */}
 
           <div className="order-2 lg:order-1">
             <img
               src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=900"
               alt=""
-              className="rounded-3xl shadow-xl object-cover hover:scale-105 duration-500"
+              className="h-64 w-full rounded-3xl object-cover shadow-xl duration-500 hover:scale-105 sm:h-96"
             />
           </div>
 
           {/* Text */}
 
           <div className="order-1 lg:order-2">
-            <h1 className="text-5xl font-bold mb-8">12th</h1>
+            <h1 className="mb-5 text-3xl font-bold sm:mb-8 sm:text-4xl lg:text-5xl">12th</h1>
 
             <div className="space-y-8">
               <div>
-                <h2 className="text-3xl font-bold mb-4">
+                <h2 className="mb-3 text-xl font-bold sm:mb-4 sm:text-2xl lg:text-3xl">
                   12th with NIOS Open Board at NeuroSharp Center
                 </h2>
 
-                <p className="text-gray-700 leading-9 text-lg">
+                <p className="text-base leading-7 text-gray-700 sm:text-lg sm:leading-9">
                   NIOS 12th Open Board is a government-recognized open schooling
                   board under the Ministry of Education. It allows students to
                   choose subjects freely, download study material, and appear
@@ -93,11 +93,11 @@ function CourseProgramPageOB() {
               </div>
 
               <div>
-                <h2 className="text-3xl font-bold mb-4">
+                <h2 className="mb-3 text-xl font-bold sm:mb-4 sm:text-2xl lg:text-3xl">
                   Step Into Success: 12th with BOSSE Open Board
                 </h2>
 
-                <p className="text-gray-700 leading-9 text-lg">
+                <p className="text-base leading-7 text-gray-700 sm:text-lg sm:leading-9">
                   BOSSE 12th Open Board is a government-recognized open
                   schooling system by the Sikkim Government. It offers flexible
                   Class 12 education with online study materials, a wide range

@@ -1,75 +1,69 @@
-import { FaChevronDown } from "react-icons/fa";
+import { useState } from "react";
+import { FaBars, FaTimes } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import nspl_logo from "../assets/NSPL_logo.jpeg"
 
 function Navbar() {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const links = [
+    ["Home", "/"],
+    ["University Courses", "/universitycourses"],
+    ["Training Course", "/training-course"],
+    ["Job Oriented Course", "/job-oriented-course"],
+    ["Placement", "/placement"],
+    ["Contact Us", "/contact-us"],
+  ];
+
   return (
-    <nav className="bg-white shadow-sm">
-      <div className="max-w-7xl mx-auto">
-        <div className="flex items-center justify-between h-24">
+    <nav className="relative bg-white shadow-sm">
+      <div className="max-w-7xl mx-auto px-5 sm:px-6">
+        <div className="flex items-center justify-between h-18 sm:h-24">
           {/* Logo */}
           <Link to="/" className="flex items-center">
             <img
               src={nspl_logo}
               alt="NSPL Logo"
-              className="h-20 w-auto object-contain"
+              className="h-14 w-auto object-contain sm:h-20"
             />
           </Link>
 
           {/* Navigation Links */}
           <div className="hidden lg:flex items-center gap-6 text-[16px] font-semibold">
-            <Link
-              to="/"
-              className="text-[#d32f2f] hover:text-[#d32f2f] transition"
-            >
-              Home
-            </Link>
-
-            <Link
-              to="/universitycourses"
-              className="text-gray-900 hover:text-[#d32f2f] transition"
-            >
-              University Courses
-            </Link>
-                      
-            <Link
-              to="/training-course"
-              className="text-gray-900 hover:text-[#d32f2f] transition"
-            >
-              Training Course
-            </Link>
-
-            <Link
-              to="/job-oriented-course"
-              className="text-gray-900 hover:text-[#d32f2f] transition"
-            >
-              Job Oriented Course
-            </Link>
-
-            <Link
-              to="/placement"
-              className="text-gray-900 hover:text-[#d32f2f] transition"
-            >
-              Placement
-            </Link>
-
-            <Link
-              to="/contact-us"
-              className="text-gray-900 hover:text-[#d32f2f] transition"
-            >
-              Contact Us
-            </Link>
-
-            <button className="flex items-center gap-2 text-gray-900 hover:text-[#d32f2f] transition">
-              About
-              <FaChevronDown className="text-xs mt-1" />
-            </button>
+            {links.map(([label, to]) => (
+              <Link key={to} to={to} className="text-gray-900 transition hover:text-[#d32f2f]">
+                {label}
+              </Link>
+            ))}
           </div>
 
           {/* Mobile Menu Button */}
-          <button className="lg:hidden text-3xl">☰</button>
+          <button
+            type="button"
+            className="rounded p-2 text-2xl text-gray-900 transition hover:bg-red-50 hover:text-[#d32f2f] lg:hidden"
+            aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-expanded={menuOpen}
+            onClick={() => setMenuOpen((open) => !open)}
+          >
+            {menuOpen ? <FaTimes /> : <FaBars />}
+          </button>
         </div>
       </div>
+      {menuOpen && (
+        <div className="absolute inset-x-0 z-50 border-t border-gray-100 bg-white px-5 py-4 shadow-lg lg:hidden">
+          <div className="mx-auto grid max-w-7xl gap-1">
+            {links.map(([label, to]) => (
+              <Link
+                key={to}
+                to={to}
+                onClick={() => setMenuOpen(false)}
+                className="rounded px-4 py-3 font-semibold text-gray-900 transition hover:bg-red-50 hover:text-[#d32f2f]"
+              >
+                {label}
+              </Link>
+            ))}
+          </div>
+        </div>
+      )}
     </nav>
   );
 }

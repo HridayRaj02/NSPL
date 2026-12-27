@@ -24,7 +24,7 @@ function HeroPageSlider() {
       }}
       pagination={{ clickable: true }}
       navigation
-      className="w-full h-[650px]"
+      className="h-64 w-full sm:h-96 lg:h-[650px]"
     >
       {slides.map((image, index) => (
         <SwiperSlide key={index}>

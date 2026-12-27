@@ -1,14 +1,14 @@
 function CourseProgramPageOC() {
   return (
-    <section className="bg-white py-16">
-      <div className="max-w-7xl mx-auto px-6">
+    <section className="bg-white py-12 sm:py-16">
+      <div className="mx-auto max-w-7xl px-5 sm:px-6">
         {/* UG Program */}
-        <div className="grid lg:grid-cols-2 gap-24">
+        <div className="grid gap-8 lg:grid-cols-2 lg:gap-24">
           {/* Left */}
           <div>
-            <h2 className="text-5xl font-bold text-black mb-8">UG PROGRAM</h2>
+            <h2 className="mb-5 text-3xl font-bold text-black sm:mb-8 sm:text-4xl lg:text-5xl">UG PROGRAM</h2>
 
-            <ul className="space-y-5 text-2xl text-gray-800 list-disc pl-8">
+            <ul className="list-disc space-y-3 pl-6 text-lg text-gray-800 sm:space-y-5 sm:pl-8 sm:text-xl lg:text-2xl">
               <li>BA</li>
               <li>B.Sc (PCM, PCB, ZBC)</li>
               <li>BCA</li>
@@ -17,8 +17,8 @@ function CourseProgramPageOC() {
           </div>
 
           {/* Right */}
-          <div className="pt-24">
-            <ul className="space-y-5 text-2xl text-gray-800 list-disc pl-8">
+          <div className="lg:pt-24">
+            <ul className="list-disc space-y-3 pl-6 text-lg text-gray-800 sm:space-y-5 sm:pl-8 sm:text-xl lg:text-2xl">
               <li>B.Com</li>
               <li>BBA</li>
               <li>BA-JMC</li>
@@ -27,12 +27,12 @@ function CourseProgramPageOC() {
         </div>
 
         {/* PG Program */}
-        <div className="grid lg:grid-cols-2 gap-24 mt-20">
+        <div className="mt-12 grid gap-8 lg:mt-20 lg:grid-cols-2 lg:gap-24">
           {/* Left */}
           <div>
-            <h2 className="text-5xl font-bold text-black mb-8">PG PROGRAM</h2>
+            <h2 className="mb-5 text-3xl font-bold text-black sm:mb-8 sm:text-4xl lg:text-5xl">PG PROGRAM</h2>
 
-            <ul className="space-y-5 text-2xl text-gray-800 list-disc pl-8">
+            <ul className="list-disc space-y-3 pl-6 text-lg text-gray-800 sm:space-y-5 sm:pl-8 sm:text-xl lg:text-2xl">
               <li>MA</li>
               <li>M.Sc (Physics, Chemistry, Maths, CS)</li>
               <li>MA-JMC</li>
@@ -41,8 +41,8 @@ function CourseProgramPageOC() {
           </div>
 
           {/* Right */}
-          <div className="pt-24">
-            <ul className="space-y-5 text-2xl text-gray-800 list-disc pl-8">
+          <div className="lg:pt-24">
+            <ul className="list-disc space-y-3 pl-6 text-lg text-gray-800 sm:space-y-5 sm:pl-8 sm:text-xl lg:text-2xl">
               <li>M.Com</li>
               <li>M.Lib</li>
               <li>MCA (Data Science)</li>
@@ -51,12 +51,12 @@ function CourseProgramPageOC() {
         </div>
 
         {/* Online Learning Mode Universities */}
-        <div className="mt-28">
-          <h3 className="text-4xl font-bold text-black mb-8">
+        <div className="mt-14 sm:mt-20 lg:mt-28">
+          <h3 className="mb-5 text-2xl font-bold text-black sm:mb-8 sm:text-3xl lg:text-4xl">
             Online Learning Mode Universities
           </h3>
 
-          <ul className="space-y-4 text-2xl text-gray-800 list-disc pl-8">
+          <ul className="list-disc space-y-3 pl-6 text-lg text-gray-800 sm:space-y-4 sm:pl-8 sm:text-xl lg:text-2xl">
             <li>Amity University, Noida (UP)</li>
             <li>Shoolini University, Himachal</li>
             <li>Manipal University (Jaipur, Sikkim, Bangalore)</li>
